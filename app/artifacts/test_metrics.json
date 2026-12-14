@@ -1,0 +1,29 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.48848,
+    "balanced_accuracy": 0.8254920650606484,
+    "precision_macro": 0.480361760533452,
+    "recall_macro": 0.8254920650606484,
+    "f1_macro": 0.47533337331821257,
+    "f1_weighted": 0.5956003274288191,
+    "roc_auc_ovr_macro": 0.9470609924445988
+  },
+  "Random Forest": {
+    "accuracy": 0.985495,
+    "balanced_accuracy": 0.8217486431053221,
+    "precision_macro": 0.8792526802794199,
+    "recall_macro": 0.8217486431053221,
+    "f1_macro": 0.8445447387389045,
+    "f1_weighted": 0.9825555170413947,
+    "roc_auc_ovr_macro": 0.9820128892527206
+  },
+  "LightGBM": {
+    "accuracy": 0.908465,
+    "balanced_accuracy": 0.9184128864727471,
+    "precision_macro": 0.7967124652749722,
+    "recall_macro": 0.9184128864727471,
+    "f1_macro": 0.8215435898792289,
+    "f1_weighted": 0.9421318584501341,
+    "roc_auc_ovr_macro": 0.9891148545834406
+  }
+}
